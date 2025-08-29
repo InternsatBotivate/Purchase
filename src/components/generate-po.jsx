@@ -19,10 +19,10 @@ import { toast } from "sonner";
 import { AuthContext } from "../context/AuthContext";
 
 // Constants
-const SHEET_ID = "1NUxf4pnQ-CtCFUjA5rqLgYEJiU77wQlwVyimjt8RmFQ";
+const SHEET_ID = "1nOwuz2pnGMQRXKYjKu7QXggvWEnUFVeeh4Vxqe1LXBg";
 const INDENT_PO_SHEET = "INDENT-PO";
 const DATA_START_ROW = 6; // FIX: Corrected from 7 to 5 to fix 2-row offset
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzj9zlZTEhdlmaMt78Qy3kpkz7aOfVKVBRuJkd3wv_UERNrIRCaepSULpNa7W1g-pw/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxeWI6jn9sOuAzGIV8cM_1EzL0KOpXMiyTfSWLwJ9YEGiHI280Ki368Ulu3F-V9aEcd/exec";
 
 // Column mappings
 const COL_INDENT_ID = 1;
@@ -363,7 +363,7 @@ const GeneratePurchaseOrder = () => {
         payload.append("fileName", file.name);
         payload.append("mimeType", file.type);
         payload.append("base64Data", base64Data);
-        payload.append("folderId", "1stVz__roPfr5SBqKqfU_GPlxjJkYmsey");
+        payload.append("folderId", "1k0dGpTHzg7YHiAjIpVpz6smcy28g1OIM");
 
         const response = await fetch(SCRIPT_URL, {
             method: "POST",

@@ -57,13 +57,13 @@ function formatTimestamp(timestampStr) {
   })
 }
 
-const SHEET_ID = "1NUxf4pnQ-CtCFUjA5rqLgYEJiU77wQlwVyimjt8RmFQ"
+const SHEET_ID = "1nOwuz2pnGMQRXKYjKu7QXggvWEnUFVeeh4Vxqe1LXBg"
 const DRIVE_FOLDER_ID = "1gvF8u9ZI1Cd0Ajsm4dXHVFOcp2v1GLCQ"; // Your actual folder ID
 const INDENT_PO_SHEET = "INDENT-PO"
 const LIFT_ACCOUNTS_SHEET = "LIFT-ACCOUNTS"
 const MASTER_SHEET_NAME = "Master"
 const API_URL =
-  "https://script.google.com/macros/s/AKfycbzj9zlZTEhdlmaMt78Qy3kpkz7aOfVKVBRuJkd3wv_UERNrIRCaepSULpNa7W1g-pw/exec"
+  "https://script.google.com/macros/s/AKfycbxeWI6jn9sOuAzGIV8cM_1EzL0KOpXMiyTfSWLwJ9YEGiHI280Ki368Ulu3F-V9aEcd/exec"
 
 const DATA_START_ROW = 7; // Corrected the start row
 

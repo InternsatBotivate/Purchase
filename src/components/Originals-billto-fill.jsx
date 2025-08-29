@@ -10,7 +10,7 @@ const OriginalBillsFiledPage = () => {
   const [submitting, setSubmitting] = useState(false); // Changed from submitting object
   const [submittedRows, setSubmittedRows] = useState(new Set());
 
-  const SHEET_ID = "1NUxf4pnQ-CtCFUjA5rqLgYEJiU77wQlwVyimjt8RmFQ";
+  const SHEET_ID = "1nOwuz2pnGMQRXKYjKu7QXggvWEnUFVeeh4Vxqe1LXBg";
   const SHEET_NAME = "ACCOUNTS";
 
   // Updated date format function to handle Date(year,month,day,hour,minute,second) format
@@ -130,7 +130,7 @@ const OriginalBillsFiledPage = () => {
     setSubmitting(true);
 
     try {
-      const appsScriptUrl = 'https://script.google.com/macros/s/AKfycbzj9zlZTEhdlmaMt78Qy3kpkz7aOfVKVBRuJkd3wv_UERNrIRCaepSULpNa7W1g-pw/exec';
+      const appsScriptUrl = 'https://script.google.com/macros/s/AKfycbxeWI6jn9sOuAzGIV8cM_1EzL0KOpXMiyTfSWLwJ9YEGiHI280Ki368Ulu3F-V9aEcd/exec';
       
       const currentDate = new Date();
       const actualDateTime = currentDate.toLocaleString("en-GB", { hour12: false }).replace(",", "");
